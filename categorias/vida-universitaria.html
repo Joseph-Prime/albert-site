@@ -5,44 +5,51 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Entradas sobre evaluaciones, experiencias y oportunidades de la vida universitaria.">
   <title>Vida universitaria | Albert Perez</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
   <link rel="stylesheet" href="../site.css">
 </head>
 <body>
   <header class="site-header">
-    <nav class="wrap site-nav" aria-label="Navegación principal">
-      <a class="brand" href="../index.html">Albert Perez</a>
-      <div class="nav-links">
-        <a href="../index.html#sobre-mi">Sobre mí</a>
-        <a href="../index.html#entradas">Todas las entradas</a>
+    <nav class="navbar navbar-expand-md container site-nav" data-bs-theme="light" aria-label="Navegación principal">
+      <a class="brand navbar-brand" href="../index.html">Albert Perez</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSite" aria-controls="navbarSite" aria-expanded="false" aria-label="Abrir navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarSite">
+        <div class="nav-links navbar-nav">
+          <a class="nav-link" href="../index.html#sobre-mi">Sobre mí</a>
+          <a class="nav-link" href="../index.html#entradas">Todas las entradas</a>
+        </div>
       </div>
     </nav>
   </header>
-  <main class="page wrap">
+  <main class="page container">
     <p class="eyebrow">Categoría · 3 entradas</p>
     <h1>Vida universitaria</h1>
     <p class="page-lead">Reflexiones sobre prepararse para las clases, aprender junto a otras personas y aprovechar cada etapa universitaria.</p>
-    <div class="entry-list">
-      <article class="entry-card">
+    <div class="entry-list d-grid gap-3">
+      <article class="entry-card card">
         <h2><a href="../entradas/08-preparar-evaluacion.html">Prepararme para una evaluación</a></h2>
         <p>Repasar en varias sesiones, hacer preguntas y descansar bien son formas útiles de prepararse para una prueba.</p>
       </article>
-      <article class="entry-card">
+      <article class="entry-card card">
         <h2><a href="../entradas/09-vida-universitaria.html">Lo que aporta la vida universitaria</a></h2>
         <p>La universidad permite intercambiar ideas, descubrir intereses y fortalecer habilidades para el futuro.</p>
       </article>
-      <article class="entry-card">
+      <article class="entry-card card">
         <h2><a href="../entradas/10-cada-clase-oportunidad.html">Cada clase, una oportunidad</a></h2>
         <p>Mantener la curiosidad y aprender de los retos ayuda a seguir avanzando paso a paso.</p>
       </article>
     </div>
-    <a class="back-link" href="../index.html#entradas">← Volver a todas las entradas</a>
+    <a class="back-link btn btn-link px-0" href="../index.html#entradas">← Volver a todas las entradas</a>
   </main>
   <footer class="site-footer">
-    <div class="wrap">
+    <div class="container">
       <p>Proyecto académico · Albert Perez · Universidad Tecnológica del Sur (UTESUR)<br>
       Azua de Compostela, República Dominicana ·
       <a href="https://www.google.com/maps/search/?api=1&amp;query=Universidad+Tecnologica+del+Sur+UTESUR+Azua+Republica+Dominicana" target="_blank" rel="noopener noreferrer">Ver ubicación en Google Maps</a></p>
     </div>
   </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 </body>
 </html>
