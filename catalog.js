@@ -5,7 +5,8 @@ const products = [
     category: "motor-transmision",
     categoryLabel: "Motor y transmisión",
     price: 2800,
-    icon: "⚙️",
+    image: "assets/photos/motorcycle-chain.jpg",
+    imageAlt: "Detalle de cadena para motocicleta",
     description: "Cadena y piñones para reemplazar el conjunto de transmisión.",
     details: "Kit de arrastre de ejemplo con paso 428. Verifica el número de eslabones, los dientes de los piñones y la compatibilidad con el modelo de tu motocicleta."
   },
@@ -15,19 +16,21 @@ const products = [
     category: "motor-transmision",
     categoryLabel: "Motor y transmisión",
     price: 350,
-    icon: "✨",
+    image: "assets/photos/spark-plug.jpg",
+    imageAlt: "Bujías de motocicleta de varios electrodos",
     description: "Bujía de repuesto para motocicletas de cuatro tiempos.",
     details: "Bujía de ejemplo para motocicleta 4T. El grado térmico, alcance de rosca y separación deben coincidir con las especificaciones del fabricante."
   },
   {
     id: "aceite-moto-20w50",
-    name: "Aceite para motor 20W-50 · 1 L",
+    name: "Filtro de aceite para motocicleta",
     category: "motor-transmision",
     categoryLabel: "Motor y transmisión",
     price: 650,
-    icon: "🛢️",
-    description: "Aceite de motor para mantenimiento periódico.",
-    details: "Aceite 20W-50 de ejemplo en envase de 1 litro. Usa únicamente el tipo y la viscosidad recomendados en el manual de tu motocicleta."
+    image: "assets/photos/motorcycle-oil-filter.jpg",
+    imageAlt: "Filtro de aceite para motocicleta",
+    description: "Filtro de repuesto para el mantenimiento periódico del motor.",
+    details: "Filtro de aceite de ejemplo para motocicleta. Revisa el modelo, las dimensiones y el intervalo de cambio indicados por el fabricante."
   },
   {
     id: "filtro-aire-moto",
@@ -35,7 +38,8 @@ const products = [
     category: "motor-transmision",
     categoryLabel: "Motor y transmisión",
     price: 450,
-    icon: "🌬️",
+    image: "assets/photos/motorcycle-air-filter.jpg",
+    imageAlt: "Filtro de aire de espuma para motocicleta",
     description: "Repuesto de mantenimiento para el sistema de admisión.",
     details: "Filtro de aire de ejemplo. La forma y el montaje dependen del modelo y año de la motocicleta; compara la pieza con la original."
   },
@@ -45,7 +49,8 @@ const products = [
     category: "frenos-suspension",
     categoryLabel: "Frenos y suspensión",
     price: 550,
-    icon: "🛑",
+    image: "assets/photos/motorcycle-brake-pads.jpg",
+    imageAlt: "Pastilla de freno de motocicleta",
     description: "Juego de pastillas para freno de disco delantero.",
     details: "Pastillas de freno de ejemplo para motocicleta. Compara la forma y el código de la pieza con la pinza instalada; un técnico debe revisar el sistema antes de circular."
   },
@@ -55,7 +60,8 @@ const products = [
     category: "frenos-suspension",
     categoryLabel: "Frenos y suspensión",
     price: 400,
-    icon: "🧱",
+    image: "assets/photos/motorcycle-drum-brake.jpg",
+    imageAlt: "Componentes de un freno de tambor de motocicleta",
     description: "Repuesto de fricción para sistema de tambor trasero.",
     details: "Zapata de freno de ejemplo para sistemas de tambor. Confirma el diámetro y la forma del conjunto con la pieza original o el manual de servicio."
   },
@@ -65,19 +71,21 @@ const products = [
     category: "frenos-suspension",
     categoryLabel: "Frenos y suspensión",
     price: 2900,
-    icon: "🔩",
+    image: "assets/photos/motorcycle-shock.jpg",
+    imageAlt: "Amortiguador trasero montado en una motocicleta",
     description: "Amortiguador de reemplazo para suspensión trasera.",
     details: "Amortiguador de ejemplo. Mide la distancia entre centros y revisa los anclajes y la carga recomendada para confirmar compatibilidad con tu motocicleta."
   },
   {
     id: "camara-moto-18",
-    name: "Cámara para motocicleta aro 18",
+    name: "Neumático para motocicleta aro 18",
     category: "ruedas-electricos",
     categoryLabel: "Ruedas y eléctricos",
     price: 650,
-    icon: "🛞",
-    description: "Cámara de aire para neumático de motocicleta aro 18.",
-    details: "Cámara de ejemplo para aro 18. Confirma el ancho del neumático, el tipo de válvula y si la rueda de tu motocicleta usa cámara."
+    image: "assets/photos/motorcycle-tires.jpg",
+    imageAlt: "Neumáticos para motocicleta apilados",
+    description: "Neumático de reemplazo para motocicleta aro 18.",
+    details: "Neumático de ejemplo para aro 18. Confirma las medidas, el índice de carga y el tipo de uso recomendado para tu motocicleta."
   },
   {
     id: "bateria-moto-12v",
@@ -85,7 +93,8 @@ const products = [
     category: "ruedas-electricos",
     categoryLabel: "Ruedas y eléctricos",
     price: 2250,
-    icon: "🔋",
+    image: "assets/photos/motorcycle-battery.jpg",
+    imageAlt: "Batería de 12 voltios para motocicleta",
     description: "Batería de reemplazo para sistema eléctrico de 12 voltios.",
     details: "Batería de 12 V de ejemplo. Comprueba dimensiones, polaridad, capacidad y tipo de terminales que requiere el modelo de tu motocicleta."
   },
@@ -95,7 +104,8 @@ const products = [
     category: "ruedas-electricos",
     categoryLabel: "Ruedas y eléctricos",
     price: 850,
-    icon: "💡",
+    image: "assets/photos/motorcycle-light.jpg",
+    imageAlt: "Faro delantero encendido en una motocicleta",
     description: "Luces auxiliares LED de ejemplo para motocicleta.",
     details: "Juego de luces LED auxiliar de ejemplo. Confirma voltaje, consumo y normativa local; la instalación eléctrica debe realizarse correctamente para evitar daños."
   }
@@ -116,7 +126,7 @@ function productCard(product) {
     <div class="col-12 col-sm-6 col-xl-4 product-column" data-category="${product.category}" data-search="${product.name.toLowerCase()} ${product.categoryLabel.toLowerCase()}">
       <article class="product-card">
         <a class="product-art text-decoration-none" href="${productUrl}" aria-label="Ver ${product.name}">
-          <span class="product-icon" role="img" aria-label="${product.categoryLabel}">${product.icon}</span>
+          <img class="product-image" src="${root}${product.image}" alt="${product.imageAlt}" loading="lazy" decoding="async">
         </a>
         <div class="product-body">
           <p class="product-category">${product.categoryLabel}</p>
@@ -176,7 +186,7 @@ function mountFooter() {
       <div class="container">
         <div class="d-flex flex-column flex-md-row justify-content-between gap-3">
           <div><a class="footer-brand text-decoration-none" href="${home || "#inicio"}">MotoPiezas</a><p class="mt-1">Repuestos para motocicletas · Catálogo de ejemplo</p></div>
-          <p>Precios ilustrativos expresados en DOP.<br>Verifica compatibilidad, precio y disponibilidad antes de comprar.</p>
+          <p>Precios ilustrativos expresados en DOP.<br>Verifica compatibilidad, precio y disponibilidad antes de comprar.<br><a href="${root}creditos.html">Créditos y licencias de las fotos</a></p>
         </div>
         <div class="footer-location mt-4">
           <div>
@@ -299,7 +309,7 @@ function renderProductDetail() {
   mount.innerHTML = `
     <div class="row align-items-center g-4 g-lg-5">
       <div class="col-lg-5">
-        <div class="product-detail-art"><span class="product-icon" role="img" aria-label="${product.categoryLabel}">${product.icon}</span></div>
+        <div class="product-detail-art"><img class="product-detail-image" src="${root}${product.image}" alt="${product.imageAlt}" decoding="async"></div>
       </div>
       <div class="col-lg-7">
         <p class="eyebrow"><a class="text-decoration-none" href="${categoryUrl}">${product.categoryLabel}</a></p>
