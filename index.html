@@ -3,486 +3,117 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portafolio académico de Albert Perez, estudiante de UTESUR.">
-  <title>Mi portafolio | Albert Perez</title>
+  <meta name="description" content="Catálogo de repuestos y accesorios para bicicletas con precios de ejemplo en pesos dominicanos.">
+  <meta name="theme-color" content="#f7f8f5">
+  <title>Rueda Libre | Repuestos para bicicletas</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-  <style>
-    :root {
-      color-scheme: light;
-      --bs-primary: #a84f36;
-      --bs-primary-rgb: 168, 79, 54;
-      --ink: #29231f;
-      --muted: #71685f;
-      --accent: #a84f36;
-      --accent-dark: #713b2b;
-      --accent-light: #f3e8de;
-      --paper: #faf8f4;
-      --line: #e7ded5;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: "Segoe UI", Arial, sans-serif;
-      line-height: 1.6;
-    }
-
-    a {
-      color: inherit;
-    }
-
-    header {
-      border-bottom: 1px solid var(--line);
-      background: rgba(250, 248, 244, 0.96);
-    }
-
-    .site-nav {
-      min-height: 74px;
-    }
-
-    .brand {
-      color: var(--accent-dark);
-      font-size: 1.05rem;
-      font-weight: 750;
-      letter-spacing: -0.02em;
-      text-decoration: none;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-      font-size: 0.92rem;
-      text-decoration: none;
-    }
-
-    .nav-links a:hover,
-    .nav-links a:focus-visible {
-      color: var(--accent);
-    }
-
-    .hero {
-      padding: 88px 0 76px;
-      background:
-        radial-gradient(ellipse at 85% 25%, rgba(220, 183, 162, 0.35), transparent 32%),
-        var(--paper);
-    }
-
-    .eyebrow {
-      margin: 0 0 14px;
-      color: var(--accent);
-      font-size: 0.8rem;
-      font-weight: 750;
-      letter-spacing: 0.13em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      max-width: 680px;
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2.6rem, 6vw, 4.7rem);
-      letter-spacing: -0.055em;
-      line-height: 1.05;
-    }
-
-    h1 span {
-      color: var(--accent);
-    }
-
-    .intro {
-      max-width: 600px;
-      margin: 22px 0 28px;
-      color: var(--muted);
-      font-size: 1.08rem;
-    }
-
-    .btn-primary {
-      --bs-btn-bg: var(--accent);
-      --bs-btn-border-color: var(--accent);
-      --bs-btn-hover-bg: var(--accent-dark);
-      --bs-btn-hover-border-color: var(--accent-dark);
-      --bs-btn-active-bg: var(--accent-dark);
-      --bs-btn-active-border-color: var(--accent-dark);
-    }
-
-    .hero-card {
-      min-height: 260px;
-      display: grid;
-      place-items: center;
-      padding: 28px;
-      border: 1px solid var(--line);
-      border-radius: 4px;
-      background: var(--accent-light);
-      text-align: center;
-    }
-
-    .hero-card img {
-      width: 118px;
-      height: 118px;
-      border: 8px solid rgba(255, 255, 255, 0.72);
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: center 25%;
-    }
-
-    .hero-card p {
-      margin: 14px 0 0;
-      color: var(--accent-dark);
-      font-weight: 650;
-    }
-
-    section {
-      padding: 66px 0;
-      scroll-margin-top: 20px;
-    }
-
-    .section-heading {
-      margin: 0 0 10px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(1.8rem, 4vw, 2.5rem);
-      letter-spacing: -0.035em;
-    }
-
-    .section-lead {
-      max-width: 640px;
-      margin: 0 0 30px;
-      color: var(--muted);
-    }
-
-    .about {
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-      background: #fff;
-    }
-
-    .about-copy {
-      max-width: 760px;
-      color: var(--muted);
-    }
-
-    .category-nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin: 24px 0 42px;
-    }
-
-    .category-group {
-      margin-top: 38px;
-      scroll-margin-top: 20px;
-    }
-
-    .category-heading {
-      margin: 0 0 16px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.55rem;
-    }
-
-    .post-card {
-      min-height: 175px;
-      padding: 24px;
-      border: 1px solid var(--line);
-      border-top: 3px solid var(--accent);
-      border-radius: 3px;
-      background: #fff;
-      box-shadow: 0 8px 26px rgba(41, 35, 31, 0.04);
-    }
-
-    .post-category {
-      margin: 0 0 9px;
-      color: var(--accent);
-      font-size: 0.74rem;
-      font-weight: 750;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    .post-card h4 {
-      margin: 0 0 8px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.2rem;
-    }
-
-    .post-card h4 a {
-      text-decoration: none;
-    }
-
-    .post-card h4 a:hover,
-    .post-card h4 a:focus-visible {
-      color: var(--accent);
-      text-decoration: underline;
-    }
-
-    .post-card > p:last-child {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.94rem;
-    }
-
-    .contact {
-      padding-bottom: 76px;
-      background: var(--accent-light);
-    }
-
-    .contact-box {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 28px;
-    }
-
-    .contact-box p {
-      max-width: 550px;
-      margin: 0;
-      color: var(--muted);
-    }
-
-    footer {
-      padding: 28px 0;
-      background: #29231f;
-      color: #f8f2eb;
-    }
-
-    .footer-inner p {
-      margin: 0;
-      font-size: 0.9rem;
-    }
-
-    .map iframe {
-      display: block;
-      border: 0;
-      border-radius: 3px;
-    }
-
-    footer a {
-      color: #f1b49d;
-      text-decoration: none;
-    }
-
-    footer a:hover,
-    footer a:focus-visible {
-      text-decoration: underline;
-    }
-
-    @media (max-width: 700px) {
-      .hero {
-        padding: 60px 0;
-      }
-
-      .hero-card {
-        min-height: 210px;
-      }
-
-      section {
-        padding: 52px 0;
-      }
-
-      .contact-box {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="site.css">
 </head>
-<body>
-  <header>
-    <nav class="navbar navbar-expand-md container site-nav" data-bs-theme="light" aria-label="Navegación principal">
-      <a class="brand navbar-brand" href="#inicio">Albert Perez</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSite" aria-controls="navbarSite" aria-expanded="false" aria-label="Abrir navegación">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse justify-content-end" id="navbarSite">
-        <div class="nav-links navbar-nav">
-          <a class="nav-link" href="#sobre-mi">Sobre mí</a>
-          <a class="nav-link" href="#entradas">Entradas</a>
-          <a class="nav-link" href="#contacto">Contacto</a>
-        </div>
-      </div>
-    </nav>
-  </header>
-
+<body data-page-root="">
+  <div data-site-header></div>
   <main>
-    <section class="hero" id="inicio">
-      <div class="container hero-inner row align-items-center g-5">
-        <div class="col-lg-7">
-          <p class="eyebrow">Albert Perez · Estudiante</p>
-          <h1>Aprendiendo hoy,<br><span>creando el futuro.</span></h1>
-          <p class="intro">
-            ¡Hola! Soy Albert Perez. Este espacio es una pequeña muestra de lo
-            que aprendo, mis intereses y mis metas académicas.
-          </p>
-          <a class="btn btn-primary" href="#sobre-mi">Conóceme un poco más</a>
+    <section class="hero">
+      <div class="container py-5 py-lg-6">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-7">
+            <p class="eyebrow">Todo para tu próxima rodada</p>
+            <h1 class="display-title">Tu bicicleta,<br><span>lista para rodar.</span></h1>
+            <p class="hero-copy">Encuentra piezas y accesorios esenciales para cuidar tu bici, mejorar tu recorrido y volver a la ruta.</p>
+            <a class="btn btn-success btn-lg rounded-pill px-4" href="#catalogo">Explorar repuestos <span aria-hidden="true">→</span></a>
+            <p class="hero-note">Precios de ejemplo en pesos dominicanos (DOP).</p>
+          </div>
+          <div class="col-lg-5">
+            <div class="hero-art" role="img" aria-label="Ilustración de una bicicleta de montaña">
+              <span class="hero-sun"></span>
+              <span class="hero-tag">PEDAL · EXPLORA · REPITE</span>
+              <svg class="hero-bike" viewBox="0 0 520 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="130" cy="205" r="77" stroke="currentColor" stroke-width="9"/>
+                <circle cx="390" cy="205" r="77" stroke="currentColor" stroke-width="9"/>
+                <path d="M130 205L218 105L278 205H130L190 205L260 115L330 105L390 205M218 105H180M330 105L351 72H382" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M205 94H238M340 93H373M258 204L276 214" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+                <circle cx="278" cy="205" r="17" stroke="currentColor" stroke-width="7"/>
+                <path d="M278 205L297 185M278 205L258 224" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+              </svg>
+              <div class="hero-sticker"><span>🚲</span><strong>La ruta<br>te espera</strong></div>
+            </div>
+          </div>
         </div>
-        <div class="hero-card col-lg-5" aria-label="Presentación de Albert Perez">
+      </div>
+    </section>
+
+    <section class="benefits border-bottom">
+      <div class="container py-4">
+        <div class="row g-3 text-center">
+          <div class="col-12 col-md-4"><span class="benefit-icon">🔧</span> Piezas esenciales para tu bici</div>
+          <div class="col-12 col-md-4"><span class="benefit-icon">💵</span> Precios mostrados en DOP</div>
+          <div class="col-12 col-md-4"><span class="benefit-icon">📋</span> Catálogo académico de ejemplo</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 py-lg-6">
+      <div class="container">
+        <div class="section-top">
           <div>
-            <img src="albert-perez.png" alt="Albert Perez">
-            <p>Estudiante con ganas de aprender</p>
+            <p class="eyebrow">Compra por categoría</p>
+            <h2 class="section-title">¿Qué necesita tu bicicleta?</h2>
+          </div>
+          <p class="section-description">Explora el catálogo por tipo de repuesto.</p>
+        </div>
+        <div class="row g-3">
+          <div class="col-12 col-md-4">
+            <a class="category-tile" href="categorias/transmision.html"><span>⚙️</span><strong>Transmisión</strong><small>Cadenas, cambios y cassette</small><b aria-hidden="true">↗</b></a>
+          </div>
+          <div class="col-12 col-md-4">
+            <a class="category-tile" href="categorias/frenos.html"><span>🛑</span><strong>Frenos</strong><small>Pastillas, discos y cables</small><b aria-hidden="true">↗</b></a>
+          </div>
+          <div class="col-12 col-md-4">
+            <a class="category-tile" href="categorias/ruedas-accesorios.html"><span>🛞</span><strong>Ruedas y accesorios</strong><small>Cámaras, gomas y más</small><b aria-hidden="true">↗</b></a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="about" id="sobre-mi">
+    <section class="catalog-section py-5 py-lg-6" id="catalogo">
       <div class="container">
-        <p class="eyebrow">Un poco sobre mí</p>
-        <h2 class="section-heading">Curiosidad, esfuerzo y nuevas ideas</h2>
-        <p class="about-copy">
-          Actualmente curso mis estudios en UTESUR. Me interesa descubrir cómo
-          los conocimientos de cada clase pueden convertirse en nuevas ideas y
-          proyectos. Este portafolio forma parte de un proyecto de clase y
-          seguirá creciendo con cada nuevo aprendizaje.
-        </p>
+        <div class="section-top align-items-end">
+          <div>
+            <p class="eyebrow">Catálogo</p>
+            <h2 class="section-title">Repuestos para seguir rodando</h2>
+          </div>
+          <label class="search-box">
+            <span class="visually-hidden">Buscar repuestos</span>
+            <span aria-hidden="true">⌕</span>
+            <input id="product-search" type="search" class="form-control" placeholder="Buscar un repuesto…" autocomplete="off">
+          </label>
+        </div>
+        <div class="filter-row mb-4" aria-label="Filtrar por categoría">
+          <button class="btn btn-filter active" type="button" data-filter="all">Todos</button>
+          <button class="btn btn-filter" type="button" data-filter="transmision">Transmisión</button>
+          <button class="btn btn-filter" type="button" data-filter="frenos">Frenos</button>
+          <button class="btn btn-filter" type="button" data-filter="ruedas-accesorios">Ruedas y accesorios</button>
+        </div>
+        <div class="row g-4" data-product-grid data-category="all"></div>
+        <p class="empty-state d-none" data-empty-state>No encontramos repuestos con esa búsqueda.</p>
+        <p class="price-disclaimer mt-4 mb-0">Los nombres, precios, compatibilidades y disponibilidad son ilustrativos. Confirma los detalles antes de comprar.</p>
       </div>
     </section>
 
-    <section id="entradas">
+    <section class="about-strip py-5 py-lg-6">
       <div class="container">
-        <p class="eyebrow">Blog académico</p>
-        <h2 class="section-heading">Entradas para compartir lo que aprendo</h2>
-        <p class="section-lead">
-          Diez temas sobre aprendizaje, tecnología y vida universitaria.
-        </p>
-        <nav class="category-nav" aria-label="Categorías de entradas">
-          <a class="btn btn-outline-secondary btn-sm" href="categorias/aprendizaje-y-estudio.html">Aprendizaje y estudio</a>
-          <a class="btn btn-outline-secondary btn-sm" href="categorias/tecnologia-y-mundo-digital.html">Tecnología y mundo digital</a>
-          <a class="btn btn-outline-secondary btn-sm" href="categorias/vida-universitaria.html">Vida universitaria</a>
-        </nav>
-
-        <div class="category-group" id="categoria-aprendizaje">
-          <h3 class="category-heading">Aprendizaje y estudio</h3>
-          <div class="posts-grid row g-3">
-            <div class="col-12 col-md-6">
-              <article class="post-card card h-100">
-                <p class="post-category">Aprendizaje y estudio</p>
-                <h4><a href="entradas/01-aprender-paso-a-paso.html">Aprender paso a paso</a></h4>
-                <p>Dividir un tema en objetivos pequeños y practicar con constancia puede ayudar a comprender ideas nuevas.</p>
-              </article>
-            </div>
-            <div class="col-12 col-md-6">
-              <article class="post-card card h-100">
-                <p class="post-category">Aprendizaje y estudio</p>
-                <h4><a href="entradas/02-organizar-tiempo-estudio.html">Organizar el tiempo de estudio</a></h4>
-                <p>Una agenda sencilla ayuda a repartir tareas, reservar pausas y llegar con más calma a las evaluaciones.</p>
-              </article>
-            </div>
-            <div class="col-12 col-md-6">
-              <article class="post-card card h-100">
-                <p class="post-category">Aprendizaje y estudio</p>
-                <h4><a href="entradas/03-tomar-apuntes.html">Tomar apuntes que sí ayudan</a></h4>
-                <p>Resumir las ideas con tus propias palabras facilita el repaso y permite encontrar los conceptos importantes.</p>
-              </article>
-            </div>
-            <div class="col-12 col-md-6">
-              <article class="post-card card h-100">
-                <p class="post-category">Aprendizaje y estudio</p>
-                <h4><a href="entradas/04-trabajo-en-equipo.html">El valor del trabajo en equipo</a></h4>
-                <p>Escuchar, compartir ideas y repartir responsabilidades puede hacer que un proyecto de clase sea más completo.</p>
-              </article>
-            </div>
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <p class="eyebrow">Rodar se siente mejor</p>
+            <h2 class="section-title">Un buen recorrido empieza con una bici cuidada.</h2>
+            <p class="section-description mb-0">Este catálogo es un proyecto de ejemplo para encontrar rápidamente piezas de uso común y consultar sus precios en pesos dominicanos.</p>
           </div>
+          <div class="col-lg-4 text-lg-end"><a class="btn btn-dark rounded-pill px-4" href="#catalogo">Ver los repuestos</a></div>
         </div>
-
-        <div class="category-group" id="categoria-tecnologia">
-          <h3 class="category-heading">Tecnología y mundo digital</h3>
-          <div class="posts-grid row g-3">
-            <div class="col-12 col-md-6">
-              <article class="post-card card h-100">
-                <p class="post-category">Tecnología y mundo digital</p>
-                <h4><a href="entradas/05-herramientas-digitales.html">Herramientas digitales para estudiar</a></h4>
-                <p>Calendarios, documentos colaborativos y recursos educativos pueden apoyar la organización del aprendizaje.</p>
-              </article>
-            </div>
-            <div class="col-12 col-md-6">
-              <article class="post-card card h-100">
-                <p class="post-category">Tecnología y mundo digital</p>
-                <h4><a href="entradas/06-seguridad-internet.html">Seguridad y responsabilidad en internet</a></h4>
-                <p>Cuidar las contraseñas, revisar las fuentes y pensar antes de compartir son hábitos importantes en línea.</p>
-              </article>
-            </div>
-            <div class="col-12 col-md-6">
-              <article class="post-card card h-100">
-                <p class="post-category">Tecnología y mundo digital</p>
-                <h4><a href="entradas/07-proyecto-digital.html">Ideas para un proyecto digital</a></h4>
-                <p>Antes de empezar, conviene identificar una necesidad, proponer una solución sencilla y pensar cómo probarla.</p>
-              </article>
-            </div>
-          </div>
-        </div>
-
-        <div class="category-group" id="categoria-universidad">
-          <h3 class="category-heading">Vida universitaria</h3>
-          <div class="posts-grid row g-3">
-            <div class="col-12 col-md-6">
-              <article class="post-card card h-100">
-                <p class="post-category">Vida universitaria</p>
-                <h4><a href="entradas/08-preparar-evaluacion.html">Prepararme para una evaluación</a></h4>
-                <p>Repasar en varias sesiones, hacer preguntas y descansar bien son formas útiles de prepararse para una prueba.</p>
-              </article>
-            </div>
-            <div class="col-12 col-md-6">
-              <article class="post-card card h-100">
-                <p class="post-category">Vida universitaria</p>
-                <h4><a href="entradas/09-vida-universitaria.html">Lo que aporta la vida universitaria</a></h4>
-                <p>La universidad permite intercambiar ideas, descubrir intereses y fortalecer habilidades para el futuro.</p>
-              </article>
-            </div>
-            <div class="col-12 col-md-6">
-              <article class="post-card card h-100">
-                <p class="post-category">Vida universitaria</p>
-                <h4><a href="entradas/10-cada-clase-oportunidad.html">Cada clase, una oportunidad</a></h4>
-                <p>Mantener la curiosidad y aprender de los retos ayuda a seguir avanzando paso a paso.</p>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contacto">
-      <div class="container contact-box d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-4">
-        <div>
-          <p class="eyebrow">Seguimos en contacto</p>
-          <h2 class="section-heading">Gracias por visitar mi página</h2>
-          <p>
-            Este sitio es un proyecto académico. Más adelante puedo añadir aquí
-            mis trabajos, nuevas metas y formas de contacto.
-          </p>
-        </div>
-        <a class="btn btn-primary" href="#inicio">Volver al inicio</a>
       </div>
     </section>
   </main>
-
-  <footer>
-    <div class="footer-inner container row g-3 align-items-center">
-      <p class="col-md-6">Proyecto académico · Albert Perez · Estudiante de UTESUR</p>
-      <p class="col-md-6">
-        <strong>Universidad Tecnológica del Sur (UTESUR)</strong><br>
-        Azua de Compostela, República Dominicana ·
-        <a href="https://www.google.com/maps/search/?api=1&query=Universidad+Tecnologica+del+Sur+UTESUR+Azua+Republica+Dominicana" target="_blank" rel="noopener noreferrer">Ver ubicación en el mapa</a>
-      </p>
-      <div class="map col-12">
-        <div class="ratio ratio-16x9">
-        <iframe
-          class="w-100 h-100"
-          title="Mapa de Google con la ubicación de UTESUR en Azua"
-          src="https://maps.google.com/maps?q=Universidad%20Tecnol%C3%B3gica%20del%20Sur%20UTESUR%20Azua%20Rep%C3%BAblica%20Dominicana&output=embed"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          allowfullscreen>
-        </iframe>
-        </div>
-      </div>
-    </div>
-  </footer>
+  <div data-site-footer></div>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script src="catalog.js"></script>
 </body>
 </html>
