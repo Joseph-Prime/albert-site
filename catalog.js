@@ -1,103 +1,103 @@
 const products = [
   {
-    id: "cadena-7-8v",
-    name: "Cadena para bicicleta 7/8 velocidades",
-    category: "transmision",
-    categoryLabel: "Transmisión",
-    price: 450,
-    icon: "⛓️",
-    description: "Cadena resistente para transmisiones de 7 u 8 velocidades.",
-    details: "Una cadena de reemplazo para bicicletas con transmisión compatible de 7 u 8 velocidades. Confirma el número de velocidades de tu bicicleta y el largo requerido antes de comprar."
-  },
-  {
-    id: "cassette-7v",
-    name: "Cassette de 7 velocidades",
-    category: "transmision",
-    categoryLabel: "Transmisión",
-    price: 1250,
+    id: "kit-arrastre-428",
+    name: "Kit de arrastre 428 para motocicleta",
+    category: "motor-transmision",
+    categoryLabel: "Motor y transmisión",
+    price: 2800,
     icon: "⚙️",
-    description: "Piñón trasero de 7 velocidades para cambios suaves.",
-    details: "Cassette de ejemplo para bicicletas compatibles de 7 velocidades. Revisa el tipo de núcleo de la rueda y el rango de dientes con un técnico antes de instalarlo."
+    description: "Cadena y piñones para reemplazar el conjunto de transmisión.",
+    details: "Kit de arrastre de ejemplo con paso 428. Verifica el número de eslabones, los dientes de los piñones y la compatibilidad con el modelo de tu motocicleta."
   },
   {
-    id: "palanca-cambios-7v",
-    name: "Palanca de cambios 7 velocidades",
-    category: "transmision",
-    categoryLabel: "Transmisión",
-    price: 650,
-    icon: "🔩",
-    description: "Control de cambios práctico para el manubrio.",
-    details: "Palanca de cambios de ejemplo para una transmisión trasera de 7 velocidades. La compatibilidad puede variar según el tipo de manubrio y el desviador instalado."
-  },
-  {
-    id: "pastillas-freno-disco",
-    name: "Pastillas para freno de disco",
-    category: "frenos",
-    categoryLabel: "Frenos",
+    id: "bujia-moto-4t",
+    name: "Bujía estándar para motor 4T",
+    category: "motor-transmision",
+    categoryLabel: "Motor y transmisión",
     price: 350,
+    icon: "✨",
+    description: "Bujía de repuesto para motocicletas de cuatro tiempos.",
+    details: "Bujía de ejemplo para motocicleta 4T. El grado térmico, alcance de rosca y separación deben coincidir con las especificaciones del fabricante."
+  },
+  {
+    id: "aceite-moto-20w50",
+    name: "Aceite para motor 20W-50 · 1 L",
+    category: "motor-transmision",
+    categoryLabel: "Motor y transmisión",
+    price: 650,
+    icon: "🛢️",
+    description: "Aceite de motor para mantenimiento periódico.",
+    details: "Aceite 20W-50 de ejemplo en envase de 1 litro. Usa únicamente el tipo y la viscosidad recomendados en el manual de tu motocicleta."
+  },
+  {
+    id: "filtro-aire-moto",
+    name: "Filtro de aire para motocicleta",
+    category: "motor-transmision",
+    categoryLabel: "Motor y transmisión",
+    price: 450,
+    icon: "🌬️",
+    description: "Repuesto de mantenimiento para el sistema de admisión.",
+    details: "Filtro de aire de ejemplo. La forma y el montaje dependen del modelo y año de la motocicleta; compara la pieza con la original."
+  },
+  {
+    id: "pastillas-freno-moto",
+    name: "Pastillas de freno delanteras",
+    category: "frenos-suspension",
+    categoryLabel: "Frenos y suspensión",
+    price: 550,
     icon: "🛑",
-    description: "Repuesto para mantener el frenado bajo control.",
-    details: "Juego de pastillas de ejemplo para frenos de disco de bicicleta. La forma y el compuesto deben coincidir con la pinza; compara la pieza antes de hacer el pedido."
+    description: "Juego de pastillas para freno de disco delantero.",
+    details: "Pastillas de freno de ejemplo para motocicleta. Compara la forma y el código de la pieza con la pinza instalada; un técnico debe revisar el sistema antes de circular."
   },
   {
-    id: "disco-freno-160mm",
-    name: "Disco de freno de 160 mm",
-    category: "frenos",
-    categoryLabel: "Frenos",
-    price: 900,
-    icon: "⭕",
-    description: "Rotor de 160 mm para sistemas de freno compatibles.",
-    details: "Rotor de freno de 160 mm para bicicletas con freno de disco. Verifica el diámetro y el sistema de montaje de tu rueda antes de comprar."
+    id: "zapata-freno-trasero",
+    name: "Zapata de freno trasero",
+    category: "frenos-suspension",
+    categoryLabel: "Frenos y suspensión",
+    price: 400,
+    icon: "🧱",
+    description: "Repuesto de fricción para sistema de tambor trasero.",
+    details: "Zapata de freno de ejemplo para sistemas de tambor. Confirma el diámetro y la forma del conjunto con la pieza original o el manual de servicio."
   },
   {
-    id: "cable-freno",
-    name: "Cable de freno para bicicleta",
-    category: "frenos",
-    categoryLabel: "Frenos",
-    price: 175,
-    icon: "〰️",
-    description: "Cable de reemplazo para el mantenimiento de los frenos.",
-    details: "Cable de freno de ejemplo para mantenimiento general. Confirma si tu bicicleta utiliza cable para freno delantero o trasero y corta a la longitud adecuada."
+    id: "amortiguador-trasero",
+    name: "Amortiguador trasero para motocicleta",
+    category: "frenos-suspension",
+    categoryLabel: "Frenos y suspensión",
+    price: 2900,
+    icon: "🔩",
+    description: "Amortiguador de reemplazo para suspensión trasera.",
+    details: "Amortiguador de ejemplo. Mide la distancia entre centros y revisa los anclajes y la carga recomendada para confirmar compatibilidad con tu motocicleta."
   },
   {
-    id: "camara-26",
-    name: "Cámara 26 × 1.95/2.125",
-    category: "ruedas-accesorios",
-    categoryLabel: "Ruedas y accesorios",
-    price: 280,
+    id: "camara-moto-18",
+    name: "Cámara para motocicleta aro 18",
+    category: "ruedas-electricos",
+    categoryLabel: "Ruedas y eléctricos",
+    price: 650,
     icon: "🛞",
-    description: "Cámara para rueda 26 pulgadas con válvula Schrader.",
-    details: "Cámara de ejemplo para cubiertas de 26 × 1.95 a 2.125 pulgadas, con válvula Schrader. Comprueba la medida escrita en el costado de la cubierta."
+    description: "Cámara de aire para neumático de motocicleta aro 18.",
+    details: "Cámara de ejemplo para aro 18. Confirma el ancho del neumático, el tipo de válvula y si la rueda de tu motocicleta usa cámara."
   },
   {
-    id: "cubierta-26",
-    name: "Cubierta para bicicleta 26 × 2.125",
-    category: "ruedas-accesorios",
-    categoryLabel: "Ruedas y accesorios",
-    price: 1150,
-    icon: "🚲",
-    description: "Cubierta para rueda de 26 pulgadas y uso recreativo.",
-    details: "Cubierta de ejemplo para bicicleta con rueda de 26 pulgadas. Revisa el ancho permitido por el aro y el cuadro, además de la medida indicada en tu cubierta actual."
+    id: "bateria-moto-12v",
+    name: "Batería para motocicleta 12 V",
+    category: "ruedas-electricos",
+    categoryLabel: "Ruedas y eléctricos",
+    price: 2250,
+    icon: "🔋",
+    description: "Batería de reemplazo para sistema eléctrico de 12 voltios.",
+    details: "Batería de 12 V de ejemplo. Comprueba dimensiones, polaridad, capacidad y tipo de terminales que requiere el modelo de tu motocicleta."
   },
   {
-    id: "pedales-plataforma",
-    name: "Pedales de plataforma",
-    category: "ruedas-accesorios",
-    categoryLabel: "Ruedas y accesorios",
-    price: 500,
-    icon: "🦶",
-    description: "Par de pedales de plataforma para uso diario.",
-    details: "Par de pedales de plataforma para bicicletas de uso general. Verifica la medida de la rosca y el sentido de instalación de cada pedal."
-  },
-  {
-    id: "luces-led-bicicleta",
-    name: "Juego de luces LED para bicicleta",
-    category: "ruedas-accesorios",
-    categoryLabel: "Ruedas y accesorios",
-    price: 700,
+    id: "luces-led-moto",
+    name: "Juego de luces LED para motocicleta",
+    category: "ruedas-electricos",
+    categoryLabel: "Ruedas y eléctricos",
+    price: 850,
     icon: "💡",
-    description: "Luces delantera y trasera para mejorar tu visibilidad.",
-    details: "Juego de luces LED de ejemplo con luz delantera y trasera. La visibilidad ayuda a que otros usuarios te detecten; mantén las luces cargadas y respeta las normas de tránsito."
+    description: "Luces auxiliares LED de ejemplo para motocicleta.",
+    details: "Juego de luces LED auxiliar de ejemplo. Confirma voltaje, consumo y normativa local; la instalación eléctrica debe realizarse correctamente para evitar daños."
   }
 ];
 
@@ -107,7 +107,7 @@ const money = new Intl.NumberFormat("es-DO", {
   maximumFractionDigits: 0
 });
 const root = document.body.dataset.pageRoot || "";
-const cartKey = "rueda-libre-cart";
+const cartKey = "motopiezas-cart";
 const grid = document.querySelector("[data-product-grid]");
 
 function productCard(product) {
@@ -148,16 +148,16 @@ function mountHeader() {
   mount.innerHTML = `
     <header class="store-header">
       <nav class="navbar navbar-expand-lg container store-nav" aria-label="Navegación principal">
-        <a class="store-brand" href="${start}"><span class="brand-mark" aria-hidden="true">↗</span> Rueda Libre</a>
+        <a class="store-brand" href="${start}"><span class="brand-mark" aria-hidden="true">⚙</span> MotoPiezas</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#storeNavigation" aria-controls="storeNavigation" aria-expanded="false" aria-label="Abrir navegación">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="storeNavigation">
           <div class="navbar-nav ms-auto align-items-lg-center">
             <a class="nav-link" href="${home ? `${home}#catalogo` : "#catalogo"}">Catálogo</a>
-            <a class="nav-link" href="${root}categorias/transmision.html">Transmisión</a>
-            <a class="nav-link" href="${root}categorias/frenos.html">Frenos</a>
-            <a class="nav-link" href="${root}categorias/ruedas-accesorios.html">Ruedas y accesorios</a>
+            <a class="nav-link" href="${root}categorias/motor-transmision.html">Motor y transmisión</a>
+            <a class="nav-link" href="${root}categorias/frenos-suspension.html">Frenos y suspensión</a>
+            <a class="nav-link" href="${root}categorias/ruedas-electricos.html">Ruedas y eléctricos</a>
             <button class="btn btn-success rounded-pill ms-lg-2" type="button" data-bs-toggle="modal" data-bs-target="#cartModal">
               Carrito <span class="badge rounded-pill bg-light text-success cart-badge ms-1" data-cart-count>0</span>
             </button>
@@ -175,7 +175,7 @@ function mountFooter() {
     <footer class="store-footer">
       <div class="container">
         <div class="d-flex flex-column flex-md-row justify-content-between gap-3">
-          <div><a class="footer-brand text-decoration-none" href="${home || "#inicio"}">Rueda Libre</a><p class="mt-1">Repuestos para bicicletas · Catálogo de ejemplo</p></div>
+          <div><a class="footer-brand text-decoration-none" href="${home || "#inicio"}">MotoPiezas</a><p class="mt-1">Repuestos para motocicletas · Catálogo de ejemplo</p></div>
           <p>Precios ilustrativos expresados en DOP.<br>Verifica compatibilidad, precio y disponibilidad antes de comprar.</p>
         </div>
         <div class="footer-location mt-4">
@@ -294,7 +294,7 @@ function renderProductDetail() {
     mount.innerHTML = '<div class="alert alert-warning">No encontramos este repuesto en el catálogo.</div>';
     return;
   }
-  document.title = `${product.name} | Rueda Libre`;
+  document.title = `${product.name} | MotoPiezas`;
   const categoryUrl = `${root}categorias/${product.category}.html`;
   mount.innerHTML = `
     <div class="row align-items-center g-4 g-lg-5">
@@ -350,7 +350,7 @@ function bindCartActions() {
         const product = products.find((item) => item.id === id);
         return sum + (product ? product.price * quantity : 0);
       }, 0);
-      const order = `Consulta de repuestos - Rueda Libre\n${lines.join("\n")}\nTotal de ejemplo: ${money.format(total)} DOP`;
+      const order = `Consulta de repuestos - MotoPiezas\n${lines.join("\n")}\nTotal de ejemplo: ${money.format(total)} DOP`;
       if (!navigator.clipboard || !navigator.clipboard.writeText) {
         showToast("La copia no está disponible en este navegador. Revisa los repuestos en el carrito.");
         return;
